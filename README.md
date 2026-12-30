@@ -84,53 +84,53 @@
 
 <table align="center">
   <tr>
-    <td width="50%" valign="top">
-      <img src="res/projects/robot.svg" align="left" width="68" alt="Robotic arm picking up a block">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/robot.svg" width="68" alt="Robotic arm picking up a block"></td>
+    <td width="39%" valign="top">
       <b><a href="https://github.com/JosephLahiru/coppeliasim-python">CoppeliaSim with Python</a></b><br>
       Control a simulated robot in three lessons.<br>
       <a href="https://youtu.be/fQAKmKmehiU">Demo</a> · <a href="https://youtu.be/TGT7KbP7Dfs">Part one</a>
     </td>
-    <td width="50%" valign="top">
-      <img src="res/projects/local-ai.svg" align="left" width="68" alt="Terminal and containers">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/local-ai.svg" width="68" alt="Terminal and containers"></td>
+    <td width="39%" valign="top">
       <b><a href="https://github.com/JosephLahiru/devops-pal-mcp">DevOps Pal MCP</a></b><br>
       Run Docker commands with Ollama and MCP.<br>
       <a href="https://github.com/JosephLahiru/devops-pal-mcp#readme">Workshop</a> · <a href="https://github.com/JosephLahiru/devops-pal-mcp/tree/main/compose-files">Compose files</a>
     </td>
   </tr>
-  <tr><th colspan="2">Applied AI and research</th></tr>
+  <tr><th colspan="4">Applied AI and research</th></tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="res/projects/rubber.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/rubber.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>Rubber Tapping Assistant Program (RTAP)</b><br>
       An Android app combining Flutter, YOLO and ensemble methods.
     </td>
-    <td width="50%" valign="top">
-      <img src="res/projects/flood.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/flood.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>Flood Damage Prediction System</b><br>
       Team Metatron’s Keras model reached the IFS × Hatch ChallengerX finals.
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="res/projects/rag.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/rag.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>Agentic RAG System</b><br>
       A Flask service retrieves context from Qdrant for a local model in Ollama.
     </td>
-    <td width="50%" valign="top">
-      <img src="res/projects/car.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/car.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>AI Car Simulation</b><br>
       A Keras model drives a simulated car in CoppeliaSim.
     </td>
   </tr>
-  <tr><th colspan="2">Software and infrastructure</th></tr>
+  <tr><th colspan="4">Software and infrastructure</th></tr>
   <tr>
-    <td width="50%" valign="top">
-      <img src="res/projects/pipeline.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/pipeline.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>Argo CD Deployment and CI Pipeline Integration</b><br>
       An Azure DevOps pipeline deploys containers to Kubernetes with Argo CD.
     </td>
-    <td width="50%" valign="top">
-      <img src="res/projects/hostel.svg" align="left" width="68" alt="">
+    <td width="11%" align="center" valign="middle"><img src="res/projects/hostel.svg" width="68" alt=""></td>
+    <td width="39%" valign="top">
       <b>Hostel Management System</b><br>
       A Java app built with Spring Boot, Hibernate and MySQL.
     </td>
