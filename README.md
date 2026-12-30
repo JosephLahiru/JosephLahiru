@@ -1,4 +1,4 @@
-<h1 align="center">Yellow there 👋👋👋</h1>
+<h1 align="center"><img src="res/terminal.svg" width="960" alt="Yellow there! A little green robot waves hello."></h1>
 
 <p align="center">
   <img src="res/back2.gif" width="680" alt="A green terminal typing Hello World">
