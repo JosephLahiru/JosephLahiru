@@ -32,23 +32,52 @@
 <h3 align="center">Languages and tools</h3>
 
 <p align="center">
-  <img src="res/icons/python.svg" alt="Python" title="Python" width="40">
-  <img src="res/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="40">
-  <img src="res/icons/react.svg" alt="React" title="React" width="40">
-  <img src="res/icons/nextjs.svg" alt="Next.js" title="Next.js" width="40">
-  <img src="res/icons/nodejs.svg" alt="Node.js" title="Node.js" width="40">
-  <img src="res/icons/flutter.svg" alt="Flutter" title="Flutter" width="40">
-  <img src="res/icons/supabase.svg" alt="Supabase" title="Supabase" width="40">
-  <img src="res/icons/redis.svg" alt="Redis" title="Redis" width="40">
+  <a href="https://www.python.org"><img src="res/icons/python.svg" alt="Python" title="Python" width="40" height="40"></a>
+  <a href="https://www.typescriptlang.org/"><img src="res/icons/typescript.svg" alt="TypeScript" title="TypeScript" width="40" height="40"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="res/icons/javascript.svg" alt="JavaScript" title="JavaScript" width="40" height="40"></a>
+  <a href="https://www.java.com"><img src="res/icons/java.svg" alt="Java" title="Java" width="40" height="40"></a>
+  <a href="https://www.cprogramming.com/"><img src="res/icons/c.svg" alt="C" title="C" width="40" height="40"></a>
+  <a href="https://www.w3schools.com/cpp/"><img src="res/icons/cplusplus.svg" alt="C++" title="C++" width="40" height="40"></a>
+  <a href="https://www.w3schools.com/cs/"><img src="res/icons/csharp.svg" alt="C#" title="C#" width="40" height="40"></a>
+  <a href="https://www.php.net"><img src="res/icons/php.svg" alt="PHP" title="PHP" width="40" height="40"></a>
+  <a href="https://www.perl.org/"><img src="res/icons/perl.svg" alt="Perl" title="Perl" width="40" height="40"></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="res/icons/bash.svg" alt="Bash" title="Bash" width="40" height="40"></a>
+  <a href="https://git-scm.com/"><img src="res/icons/git.svg" alt="Git" title="Git" width="40" height="40"></a>
   <br>
-  <img src="res/icons/aws.svg" alt="AWS" title="AWS" width="40">
-  <img src="res/icons/azure.svg" alt="Azure" title="Azure" width="40">
-  <img src="res/icons/docker.svg" alt="Docker" title="Docker" width="40">
-  <img src="res/icons/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="40">
-  <img src="res/icons/linux.svg" alt="Linux" title="Linux" width="40">
-  <img src="res/icons/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="40">
-  <img src="res/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="40">
-  <img src="res/icons/arduino.svg" alt="Arduino" title="Arduino" width="40">
+  <a href="https://www.w3.org/html/"><img src="res/icons/html5.svg" alt="HTML5" title="HTML5" width="40" height="40"></a>
+  <a href="https://www.w3schools.com/css/"><img src="res/icons/css3.svg" alt="CSS3" title="CSS3" width="40" height="40"></a>
+  <a href="https://reactjs.org/"><img src="res/icons/react.svg" alt="React" title="React" width="40" height="40"></a>
+  <a href="https://nextjs.org/"><img src="res/icons/nextjs.svg" alt="Next.js" title="Next.js" width="40" height="40"></a>
+  <a href="https://nodejs.org"><img src="res/icons/nodejs.svg" alt="Node.js" title="Node.js" width="40" height="40"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="res/icons/flask.svg" alt="Flask" title="Flask" width="40" height="40"></a>
+  <a href="https://flutter.dev/"><img src="res/icons/flutter.svg" alt="Flutter" title="Flutter" width="40" height="40"></a>
+  <a href="https://developer.android.com"><img src="res/icons/android.svg" alt="Android" title="Android" width="40" height="40"></a>
+  <a href="https://firebase.google.com/"><img src="res/icons/firebase.svg" alt="Firebase" title="Firebase" width="40" height="40"></a>
+  <a href="https://postman.com"><img src="res/icons/postman.svg" alt="Postman" title="Postman" width="40" height="40"></a>
+  <a href="https://www.figma.com/"><img src="res/icons/figma.svg" alt="Figma" title="Figma" width="40" height="40"></a>
+  <br>
+  <a href="https://aws.amazon.com/"><img src="res/icons/aws.svg" alt="AWS" title="AWS" width="40" height="40"></a>
+  <a href="https://azure.microsoft.com/en-in/"><img src="res/icons/azure.svg" alt="Azure" title="Azure" width="40" height="40"></a>
+  <a href="https://www.docker.com/"><img src="res/icons/docker.svg" alt="Docker" title="Docker" width="40" height="40"></a>
+  <a href="https://kubernetes.io/"><img src="res/icons/kubernetes.svg" alt="Kubernetes" title="Kubernetes" width="40" height="40"></a>
+  <a href="https://www.linux.org/"><img src="res/icons/linux.svg" alt="Linux" title="Linux" width="40" height="40"></a>
+  <a href="https://supabase.com/"><img src="res/icons/supabase.svg" alt="Supabase" title="Supabase" width="40" height="40"></a>
+  <a href="https://redis.io/"><img src="res/icons/redis.svg" alt="Redis" title="Redis" width="40" height="40"></a>
+  <a href="https://www.mysql.com/"><img src="res/icons/mysql.svg" alt="MySQL" title="MySQL" width="40" height="40"></a>
+  <a href="https://mariadb.org/"><img src="res/icons/mariadb.svg" alt="MariaDB" title="MariaDB" width="40" height="40"></a>
+  <a href="https://www.mongodb.com/"><img src="res/icons/mongodb.svg" alt="MongoDB" title="MongoDB" width="40" height="40"></a>
+  <a href="https://www.oracle.com/"><img src="res/icons/oracle.svg" alt="Oracle" title="Oracle" width="40" height="40"></a>
+  <br>
+  <a href="https://pytorch.org/"><img src="res/icons/pytorch.svg" alt="PyTorch" title="PyTorch" width="40" height="40"></a>
+  <a href="https://www.tensorflow.org"><img src="res/icons/tensorflow.svg" alt="TensorFlow" title="TensorFlow" width="40" height="40"></a>
+  <a href="https://scikit-learn.org/"><img src="res/icons/scikit-learn.svg" alt="scikit-learn" title="scikit-learn" width="40" height="40"></a>
+  <a href="https://pandas.pydata.org/"><img src="res/icons/pandas.svg" alt="pandas" title="pandas" width="40" height="40"></a>
+  <a href="https://opencv.org/"><img src="res/icons/opencv.svg" alt="OpenCV" title="OpenCV" width="40" height="40"></a>
+  <a href="https://www.arduino.cc/"><img src="res/icons/arduino.svg" alt="Arduino" title="Arduino" width="40" height="40"></a>
+  <a href="https://unity.com/"><img src="res/icons/unity.svg" alt="Unity" title="Unity" width="40" height="40"></a>
+  <a href="https://www.blender.org/"><img src="res/icons/blender.svg" alt="Blender" title="Blender" width="40" height="40"></a>
+  <a href="https://www.photoshop.com/en"><img src="res/icons/photoshop.svg" alt="Photoshop" title="Photoshop" width="40" height="40"></a>
+  <a href="https://www.canva.com/"><img src="res/icons/canva.svg" alt="Canva" title="Canva" width="40" height="40"></a>
 </p>
 
 <h3 align="center">Things I've built and shared</h3>
