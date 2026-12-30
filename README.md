@@ -28,7 +28,7 @@
 
 <p align="center">
   ☁️ &nbsp;<strong>Former DevOps Engineer</strong> &nbsp;·&nbsp; IFS &amp; LB Finance<br>
-  📚 &nbsp;<strong>MSc in Data Science and Artificial Intelligence</strong> &nbsp;·&nbsp; 2027 intake &nbsp;·&nbsp; <a href="https://uom.lk/">University of Moratuwa</a><br>
+  📚 &nbsp;<strong>MSc (Reading) in Data Science and Artificial Intelligence</strong> &nbsp;·&nbsp; <a href="https://uom.lk/">University of Moratuwa</a><br>
   🎓 &nbsp;<strong>BSc (Hons) in ICT</strong> &nbsp;·&nbsp; First Class &nbsp;·&nbsp; <a href="https://www.ruh.ac.lk/">University of Ruhuna</a>
 </p>
 
