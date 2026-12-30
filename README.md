@@ -9,8 +9,8 @@
 </p>
 
 <p align="center">
-  I build AI agents in Python and TypeScript.<br>
-  On YouTube, I show how to program robots in CoppeliaSim.
+  I build software, experiment with AI and tinker with robots.<br>
+  I like sharing what I learn along the way.
 </p>
 
 <p align="center">
@@ -24,7 +24,8 @@
 </p>
 
 <p align="center">
-  <sub>Previously in DevOps at IFS and LB Finance &nbsp;·&nbsp; First Class BSc (Hons) in ICT, <a href="https://www.ruh.ac.lk/">University of Ruhuna</a></sub>
+  ☁️ &nbsp;<strong>Former DevOps Engineer</strong> &nbsp;·&nbsp; IFS &amp; LB Finance<br>
+  🎓 &nbsp;<strong>BSc (Hons) in ICT</strong> &nbsp;·&nbsp; First Class &nbsp;·&nbsp; <a href="https://www.ruh.ac.lk/">University of Ruhuna</a>
 </p>
 
 ---
