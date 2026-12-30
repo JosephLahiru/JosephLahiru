@@ -144,20 +144,6 @@
     </td>
   </tr>
   <tr>
-    <td><img src="res/projects/medical.svg" width="128" alt=""></td>
-    <td>
-      <b>Medical Center Management System</b><br>
-      I worked on a React web app and a Flutter mobile app for medical center management, backed by Node.js and MySQL.
-    </td>
-  </tr>
-  <tr>
-    <td><img src="res/projects/chat.svg" width="128" alt=""></td>
-    <td>
-      <b>RMI Chat App</b><br>
-      I used Java Remote Method Invocation for messaging and Hibernate to connect the app to MySQL.
-    </td>
-  </tr>
-  <tr>
     <td><img src="res/projects/hostel.svg" width="128" alt=""></td>
     <td>
       <b>Hostel Management System</b><br>
