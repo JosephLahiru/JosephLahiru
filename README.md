@@ -2,15 +2,18 @@
   <img src="res/yellow-there.gif" width="960" alt="Yellow there! A little green robot waves hello.">
 </p>
 
-<h1 align="center">Joseph Rasanjana</h1>
+<h1 align="center">
+  <img src="res/intro/spark-left.svg" width="5%" alt=""> Joseph Rasanjana <img src="res/intro/spark-right.svg" width="5%" alt="">
+</h1>
 
 <p align="center">
-  <strong>Full-Stack Engineer at Mythril Platforms, Inc.</strong> &nbsp;·&nbsp; Sri Lanka
+  <img src="res/intro/terminal.svg" width="20" alt=""> <strong>Full-Stack Engineer</strong> at <strong>Mythril Platforms, Inc.</strong>
+  &nbsp;·&nbsp; <img src="res/intro/pin.svg" width="12" alt=""> Sri Lanka
 </p>
 
 <p align="center">
-  I build software, experiment with AI and tinker with robots.<br>
-  I like sharing what I learn along the way.
+  I build <strong>software</strong>, experiment with <strong>AI</strong> and tinker with <strong>robots</strong>.<br>
+  <em>I like sharing what I learn along the way.</em>
 </p>
 
 <p align="center">
