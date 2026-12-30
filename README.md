@@ -103,8 +103,65 @@
     <td><img src="res/projects/energy.svg" width="128" alt="Power usage graph"></td>
     <td>
       <b><a href="https://github.com/JosephLahiru/SLIoT-2022">Advanced Energy Monitoring System</a></b><br>
-      My team, Metatron, built a dashboard for tracking daily energy use and won the SLIoT 2022 university category.<br>
-      <a href="https://github.com/JosephLahiru/SLIoT-2022#home-with-daily-energy-comsumption-graph">View dashboard screenshots</a>
+      My team, Metatron, built a dashboard for tracking daily energy use and won the SLIoT 2022 university category.
+    </td>
+  </tr>
+  <tr><th colspan="2">Applied AI and research</th></tr>
+  <tr>
+    <td><img src="res/projects/rubber.svg" width="128" alt=""></td>
+    <td>
+      <b>Rubber Tapping Assistant Program (RTAP)</b><br>
+      I worked on a rubber tapping assistant that combines YOLO and ensemble methods with a Flutter app for Android.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/flood.svg" width="128" alt=""></td>
+    <td>
+      <b>Flood Damage Prediction System</b><br>
+      Team Metatron used Python and Keras to predict flood damage. We reached the finals of the IFS × Hatch ChallengerX AI/ML Challenge.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/rag.svg" width="128" alt=""></td>
+    <td>
+      <b>Agentic RAG System</b><br>
+      I built a Flask service that retrieves relevant information from Qdrant and passes it to a language model running in Ollama.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/car.svg" width="128" alt=""></td>
+    <td>
+      <b>AI Car Simulation</b><br>
+      I used Python and Keras to demonstrate AI control of a simulated car in CoppeliaSim.
+    </td>
+  </tr>
+  <tr><th colspan="2">Software and infrastructure</th></tr>
+  <tr>
+    <td><img src="res/projects/pipeline.svg" width="128" alt=""></td>
+    <td>
+      <b>Argo CD Deployment and CI Pipeline Integration</b><br>
+      I connected an Azure DevOps pipeline to Argo CD to deploy Docker containers on Kubernetes.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/medical.svg" width="128" alt=""></td>
+    <td>
+      <b>Medical Center Management System</b><br>
+      I worked on a React web app and a Flutter mobile app for medical center management, backed by Node.js and MySQL.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/chat.svg" width="128" alt=""></td>
+    <td>
+      <b>RMI Chat App</b><br>
+      I used Java Remote Method Invocation for messaging and Hibernate to connect the app to MySQL.
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/hostel.svg" width="128" alt=""></td>
+    <td>
+      <b>Hostel Management System</b><br>
+      I built a Java application for hostel management with Spring Boot, Hibernate and MySQL.
     </td>
   </tr>
 </table>
