@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="104" height="34" viewBox="0 0 104 34">
+  <title>Website</title>
+  <rect x=".5" y=".5" width="103" height="33" rx="7" fill="#061610" stroke="#198758"/>
+  <g stroke="#51ff99" stroke-width="1.5" fill="none"><circle cx="18" cy="17" r="8"/><ellipse cx="18" cy="17" rx="3.5" ry="8"/><path d="M10 17h16"/></g>
+  <text x="35" y="22" fill="#dcffed" font-family="DejaVu Sans Mono,Consolas,monospace" font-size="13" font-weight="bold">Website</text>
+</svg>

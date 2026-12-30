@@ -37,7 +37,7 @@
     <path fill="#198758" d="M0 37h49v1H0zM5 34h32v1H5zM15 3h1v4h-1zM12 20h7v3h-7zM6 25h3v3H6zM23 24h5v3h-5zM27 21h3v5h-3z"/>
     <path fill="#51ff99" d="M14 0h3v3h-3zM5 6h21v1h2v2h1v9h-1v2h-2v1H5v-1H3v-2H2V9h1V7h2zM0 11h2v5H0zM29 11h2v5h-2z"/>
     <path fill="#061610" d="M6 9h19v1h1v7h-1v1H6v-1H5v-7h1z"/>
-    <path fill="#dcffed" d="M10 10h2v3h-2zM19 10h2v3h-2zM12 14h1v1h1v1h3v-1h1v-1h1v1h-1v1h-1v1h-3v-1h-1v-1h-1zM5 6h21v1H5z"/>
+    <path fill="#dcffed" d="M10 10h2v3h-2zM19 10h2v3h-2zM13 14h1v1h3v-1h1v1h-1v1h-3v-1h-1zM5 6h21v1H5z"/>
     <path fill="#51ff99" d="M9 23h14v8H9zM3 26h4v5H3z"/>
     <!-- The wrist stays fixed as the fingers swing around the local origin. -->
     <path fill="#198758" d="M28 23h5v-2h5v4h-5v1h-5z"/>

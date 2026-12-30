@@ -1,10 +1,16 @@
-<h1 align="center"><img src="res/yellow-there.gif" width="960" alt="Yellow there! A little green robot waves hello."></h1>
+<p align="center">
+  <img src="res/yellow-there.gif" width="960" alt="Yellow there! A little green robot waves hello.">
+</p>
 
-<h2 align="center">I'm Joseph Rasanjana</h2>
-<h3 align="center">Full-Stack Engineer at Mythril Platforms, Inc.</h3>
+<h1 align="center">Joseph Rasanjana</h1>
 
 <p align="center">
-  I build AI agents with Python and TypeScript. I also love making robots think and move.
+  <strong>Full-Stack Engineer at Mythril Platforms, Inc.</strong> &nbsp;·&nbsp; Sri Lanka
+</p>
+
+<p align="center">
+  I build AI agents in Python and TypeScript.<br>
+  On YouTube, I show how to program robots in CoppeliaSim.
 </p>
 
 <p align="center">
@@ -12,15 +18,13 @@
 </p>
 
 <p align="center">
-  📍 Based in Sri Lanka<br>
-  ☁️ Previously worked in DevOps at IFS and LB Finance<br>
-  🎓 BSc (Hons) in ICT, First Class · <a href="https://www.ruh.ac.lk/">University of Ruhuna</a>
+  <a href="https://josephrasanjana.com"><img src="res/links/website.svg" width="104" alt="Website"></a>
+  <a href="https://www.linkedin.com/in/josephrasanjana"><img src="res/links/linkedin.svg" width="112" alt="LinkedIn"></a>
+  <a href="https://www.youtube.com/@joe_rasa"><img src="res/links/youtube.svg" width="104" alt="YouTube"></a>
 </p>
 
 <p align="center">
-  <a href="https://josephrasanjana.com"><b>Website</b></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/josephrasanjana">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@joe_rasa">YouTube</a>
+  <sub>Previously in DevOps at IFS and LB Finance &nbsp;·&nbsp; First Class BSc (Hons) in ICT, <a href="https://www.ruh.ac.lk/">University of Ruhuna</a></sub>
 </p>
 
 ---
