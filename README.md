@@ -97,13 +97,6 @@
       <a href="https://github.com/JosephLahiru/devops-pal-mcp#readme">Workshop</a> · <a href="https://github.com/JosephLahiru/devops-pal-mcp/tree/main/compose-files">Compose files</a>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <img src="res/projects/energy.svg" align="left" width="68" alt="Power usage graph">
-      <b><a href="https://github.com/JosephLahiru/SLIoT-2022">Advanced Energy Monitoring System</a></b><br>
-      Team Metatron’s daily energy dashboard won the SLIoT 2022 university category.
-    </td>
-  </tr>
   <tr><th colspan="2">Applied AI and research</th></tr>
   <tr>
     <td width="50%" valign="top">
