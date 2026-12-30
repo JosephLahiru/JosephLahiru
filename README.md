@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  <img src="res/chappie.gif" width="540" alt="Chappie the robot">
+  <img src="res/chappie-rain.gif" width="540" alt="Chappie surrounded by falling green code">
 </p>
 
 <p align="center">
