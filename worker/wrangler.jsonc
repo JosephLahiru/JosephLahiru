@@ -1,0 +1,10 @@
+{
+  "name": "profile-cards",
+  "main": "worker.js",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "kv_namespaces": [
+    { "binding": "CARDS", "id": "fcedd54997a14eb2bc36f7c56576b580" }
+  ],
+  "triggers": { "crons": ["30 18 * * *"] }
+}
