@@ -84,70 +84,62 @@
 
 <table align="center">
   <tr>
-    <td><img src="res/projects/robot.svg" width="128" alt="Robotic arm picking up a block"></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/robot.svg" align="left" width="68" alt="Robotic arm picking up a block">
       <b><a href="https://github.com/JosephLahiru/coppeliasim-python">CoppeliaSim with Python</a></b><br>
-      Follow my three-part video tutorial to control a simulated robot with Python.<br>
-      <a href="https://youtu.be/fQAKmKmehiU">Watch the demo</a> · <a href="https://youtu.be/TGT7KbP7Dfs">Start part one</a>
+      Control a simulated robot in three lessons.<br>
+      <a href="https://youtu.be/fQAKmKmehiU">Demo</a> · <a href="https://youtu.be/TGT7KbP7Dfs">Part one</a>
     </td>
-  </tr>
-  <tr>
-    <td><img src="res/projects/local-ai.svg" width="128" alt="Terminal and containers"></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/local-ai.svg" align="left" width="68" alt="Terminal and containers">
       <b><a href="https://github.com/JosephLahiru/devops-pal-mcp">DevOps Pal MCP</a></b><br>
-      My workshop shows how to give a local Ollama model access to Docker commands through MCP.<br>
-      <a href="https://github.com/JosephLahiru/devops-pal-mcp#readme">Workshop notes</a> · <a href="https://github.com/JosephLahiru/devops-pal-mcp/tree/main/compose-files">Docker Compose files</a>
+      Run Docker commands with Ollama and MCP.<br>
+      <a href="https://github.com/JosephLahiru/devops-pal-mcp#readme">Workshop</a> · <a href="https://github.com/JosephLahiru/devops-pal-mcp/tree/main/compose-files">Compose files</a>
     </td>
   </tr>
   <tr>
-    <td><img src="res/projects/energy.svg" width="128" alt="Power usage graph"></td>
-    <td>
+    <td colspan="2" valign="top">
+      <img src="res/projects/energy.svg" align="left" width="68" alt="Power usage graph">
       <b><a href="https://github.com/JosephLahiru/SLIoT-2022">Advanced Energy Monitoring System</a></b><br>
-      My team, Metatron, built a dashboard for tracking daily energy use and won the SLIoT 2022 university category.
+      Team Metatron’s daily energy dashboard won the SLIoT 2022 university category.
     </td>
   </tr>
   <tr><th colspan="2">Applied AI and research</th></tr>
   <tr>
-    <td><img src="res/projects/rubber.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/rubber.svg" align="left" width="68" alt="">
       <b>Rubber Tapping Assistant Program (RTAP)</b><br>
-      I worked on a rubber tapping assistant that combines YOLO and ensemble methods with a Flutter app for Android.
+      An Android app combining Flutter, YOLO and ensemble methods.
     </td>
-  </tr>
-  <tr>
-    <td><img src="res/projects/flood.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/flood.svg" align="left" width="68" alt="">
       <b>Flood Damage Prediction System</b><br>
-      Team Metatron used Python and Keras to predict flood damage. We reached the finals of the IFS × Hatch ChallengerX AI/ML Challenge.
+      Team Metatron’s Keras model reached the IFS × Hatch ChallengerX finals.
     </td>
   </tr>
   <tr>
-    <td><img src="res/projects/rag.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/rag.svg" align="left" width="68" alt="">
       <b>Agentic RAG System</b><br>
-      I built a Flask service that retrieves relevant information from Qdrant and passes it to a language model running in Ollama.
+      A Flask service retrieves context from Qdrant for a local model in Ollama.
     </td>
-  </tr>
-  <tr>
-    <td><img src="res/projects/car.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/car.svg" align="left" width="68" alt="">
       <b>AI Car Simulation</b><br>
-      I used Python and Keras to demonstrate AI control of a simulated car in CoppeliaSim.
+      A Keras model drives a simulated car in CoppeliaSim.
     </td>
   </tr>
   <tr><th colspan="2">Software and infrastructure</th></tr>
   <tr>
-    <td><img src="res/projects/pipeline.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/pipeline.svg" align="left" width="68" alt="">
       <b>Argo CD Deployment and CI Pipeline Integration</b><br>
-      I connected an Azure DevOps pipeline to Argo CD to deploy Docker containers on Kubernetes.
+      An Azure DevOps pipeline deploys containers to Kubernetes with Argo CD.
     </td>
-  </tr>
-  <tr>
-    <td><img src="res/projects/hostel.svg" width="128" alt=""></td>
-    <td>
+    <td width="50%" valign="top">
+      <img src="res/projects/hostel.svg" align="left" width="68" alt="">
       <b>Hostel Management System</b><br>
-      I built a Java application for hostel management with Spring Boot, Hibernate and MySQL.
+      A Java app built with Spring Boot, Hibernate and MySQL.
     </td>
   </tr>
 </table>
