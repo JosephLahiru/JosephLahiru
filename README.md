@@ -7,8 +7,8 @@
 </h1>
 
 <p align="center">
-  <img src="res/intro/terminal.svg" width="20" alt=""> <strong>Full-Stack Engineer</strong> at <strong>Mythril Platforms, Inc.</strong>
-  &nbsp;·&nbsp; <img src="res/intro/pin.svg" width="12" alt=""> Sri Lanka
+  <img src="res/intro/terminal.svg" width="20" alt=""> <strong>Full-Stack Engineer</strong> at <strong>Mythril Platforms, Inc.</strong><br>
+  <img src="res/intro/pin.svg" width="12" alt=""> Sri Lanka &nbsp;·&nbsp; <img src="res/intro/laptop.svg" width="18" alt=""> Remote
 </p>
 
 <p align="center">
