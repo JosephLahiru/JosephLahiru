@@ -24,8 +24,7 @@
 <p align="center">
   <a href="https://josephrasanjana.com"><b>Website</b></a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/josephrasanjana">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://www.youtube.com/@joe_rasa">YouTube</a> &nbsp;·&nbsp;
-  <a href="https://orcid.org/0009-0004-4510-0694">ORCID</a>
+  <a href="https://www.youtube.com/@joe_rasa">YouTube</a>
 </p>
 
 ---
@@ -89,8 +88,7 @@
 <p align="center">
   <a href="https://github.com/JosephLahiru/visitor-counter-worker">
     <img src="https://visitor-counter.joseph-rasanjana1.workers.dev/count.svg" width="300" alt="Profile visitor count">
-  </a><br>
-  <sub>I built this <a href="https://github.com/JosephLahiru/visitor-counter-worker">counter</a> with Cloudflare Workers and D1.</sub>
+  </a>
 </p>
 
 <p align="center">
