@@ -1,4 +1,4 @@
-<h1 align="center"><img src="res/terminal.svg" width="960" alt="Yellow there! A little green robot waves hello."></h1>
+<h1 align="center"><img src="res/yellow-there.gif" width="960" alt="Yellow there! A little green robot waves hello."></h1>
 
 <h2 align="center">I'm Joseph Rasanjana</h2>
 <h3 align="center">Full-Stack Engineer at Mythril Platforms, Inc.</h3>
@@ -77,20 +77,32 @@
 
 <h3 align="center">Things I've built and shared</h3>
 
-<p align="center">
-  🤖 <b><a href="https://github.com/JosephLahiru/coppeliasim-python">CoppeliaSim with Python</a></b><br>
-  Learn to control a simulated robot with Python. <a href="https://youtu.be/fQAKmKmehiU">Watch the demo</a>
-</p>
-
-<p align="center">
-  🧠 <b><a href="https://github.com/JosephLahiru/devops-pal-mcp">DevOps Pal MCP</a></b><br>
-  A workshop demo on running language models locally with Ollama and Docker.
-</p>
-
-<p align="center">
-  ⚡ <b>Advanced Energy Monitoring System</b><br>
-  Our team, Metatron, won the university category at SLIOT 2022 with this project.
-</p>
+<table align="center">
+  <tr>
+    <td><img src="res/projects/robot.svg" width="128" alt="Robotic arm picking up a block"></td>
+    <td>
+      <b><a href="https://github.com/JosephLahiru/coppeliasim-python">CoppeliaSim with Python</a></b><br>
+      Follow my three-part video tutorial to control a simulated robot with Python.<br>
+      <a href="https://youtu.be/fQAKmKmehiU">Watch the demo</a> · <a href="https://youtu.be/TGT7KbP7Dfs">Start part one</a>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/local-ai.svg" width="128" alt="Terminal and containers"></td>
+    <td>
+      <b><a href="https://github.com/JosephLahiru/devops-pal-mcp">DevOps Pal MCP</a></b><br>
+      My workshop shows how to give a local Ollama model access to Docker commands through MCP.<br>
+      <a href="https://github.com/JosephLahiru/devops-pal-mcp#readme">Workshop notes</a> · <a href="https://github.com/JosephLahiru/devops-pal-mcp/tree/main/compose-files">Docker Compose files</a>
+    </td>
+  </tr>
+  <tr>
+    <td><img src="res/projects/energy.svg" width="128" alt="Power usage graph"></td>
+    <td>
+      <b><a href="https://github.com/JosephLahiru/SLIoT-2022">Advanced Energy Monitoring System</a></b><br>
+      My team, Metatron, built a dashboard for tracking daily energy use and won the SLIoT 2022 university category.<br>
+      <a href="https://github.com/JosephLahiru/SLIoT-2022#home-with-daily-energy-comsumption-graph">View dashboard screenshots</a>
+    </td>
+  </tr>
+</table>
 
 ---
 
