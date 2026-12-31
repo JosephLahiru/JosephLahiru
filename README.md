@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">
-  <img src="res/intro/spark-left.svg" width="4%" alt="">Joseph Rasanjana<img src="res/intro/spark-right.svg" width="4%" alt="">
+  <img src="res/intro/spark-left.svg" width="4%" alt=""> Joseph Rasanjana <img src="res/intro/spark-right.svg" width="4%" alt="">
 </h1>
 
 <p align="center">
